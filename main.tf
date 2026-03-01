@@ -109,7 +109,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   name                = "${var.labelPrefix}-A05-VM"
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
-  size                = "Standard_B1s"
+  size                = "Standard_B2s"
   admin_username      = var.admin_username
 
   network_interface_ids = [
@@ -118,7 +118,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
 
 admin_ssh_key {
   username   = var.admin_username
-  public_key = file("C:/Users/akash/.ssh/nada0038_rsa2048.pub")
+  public_key = file("C:/Users/akash/.ssh/nada0038_rsa2048_new.pub")
 }
 
   os_disk {
